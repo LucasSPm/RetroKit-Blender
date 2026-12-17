@@ -2,6 +2,8 @@ from typing import TYPE_CHECKING
 
 import bpy
 
+from .presets import STANDARD_RETRO
+
 
 class RETROKIT_PG_settings(bpy.types.PropertyGroup):
     if TYPE_CHECKING:
@@ -14,7 +16,7 @@ class RETROKIT_PG_settings(bpy.types.PropertyGroup):
             description="Target texture density in pixels per meter",
             min=1,
             soft_min=8.0,
-            default=64.0,
+            default=STANDARD_RETRO.texel_density,
             soft_max=512.0,
             max=4096,
         )
@@ -23,7 +25,7 @@ class RETROKIT_PG_settings(bpy.types.PropertyGroup):
             description="Minimum texture resolution in pixels",
             min=1,
             soft_min=8,
-            default=32,
+            default=STANDARD_RETRO.min_resolution,
             soft_max=2048,
             max=8192,
         )
@@ -32,7 +34,7 @@ class RETROKIT_PG_settings(bpy.types.PropertyGroup):
             description="Maximum texture resolution in pixels",
             min=1,
             soft_min=8,
-            default=512,
+            default=STANDARD_RETRO.max_resolution,
             soft_max=2048,
             max=8192,
         )
