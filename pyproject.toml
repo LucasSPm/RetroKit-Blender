@@ -1,0 +1,7 @@
+[tool.basedpyright]
+typeCheckingMode = "strict"
+include = ["retrokit", "tests"]
+exclude = [".venv", "**/__pycache__"]
+
+[tool.ruff]
+line-length = 88
