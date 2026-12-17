@@ -1,0 +1,14 @@
+schema_version = "1.0.0"
+
+id = "retrokit"
+version = "0.1.0"
+name = "RetroKit"
+tagline = "Create visually consistent retro 3D assets with modern lighting"
+maintainer = "Lucas Paim"
+type = "add-on"
+
+blender_version_min = "5.3.1"
+
+license = [
+    "SPDX:GPL-3.0-or-later",
+]
