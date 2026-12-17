@@ -2,6 +2,8 @@
 typeCheckingMode = "strict"
 include = ["retrokit", "tests"]
 exclude = [".venv", "**/__pycache__"]
+venvPath = "."
+venv = ".venv"
 
 [tool.ruff]
 line-length = 88
